@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Shraddha ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #ff4d6d, #ff8fa3);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 24px;
+  text-align: center;
+}
+
+.slide {
+  display: none;
+  animation: fade 0.8s ease;
+}
+
+.slide.active {
+  display: block;
+}
+
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 16px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #ff3366;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+@keyframes fade {
+  from {opacity: 0; transform: translateY(15px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="slide active">
+    <h1>Hey Shraddha 🌸</h1>
+    <p>I have something very special to tell you…</p>
+    <button onclick="nextSlide()">Tap to continue 💗</button>
+  </div>
+
+  <div class="slide">
+    <h1>Every time I think of you 💕</h1>
+    <p>My heart smiles without any reason.</p>
+    <button onclick="nextSlide()">Next 💓</button>
+  </div>
+
+  <div class="slide">
+    <h1>So let me say it ❤️</h1>
+    <p><strong>Hey Shraddha, I love you.</strong></p>
+    <button onclick="nextSlide()">Next 💖</button>
+  </div>
+
+  <div class="slide">
+    <h1>You are my favourite feeling 🌹</h1>
+    <p>Today, tomorrow, and always.</p>
+    <button onclick="nextSlide()">Next ❤️‍🔥</button>
+  </div>
+
+  <div class="slide">
+    <h1>Will you be my Valentine? 💍</h1>
+    <p><strong>Not just this life…<br>but for the next 7 lives 💞</strong></p>
+    <p>🌸 Forever us 🌸</p>
+  </div>
+
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll('.slide');
+
+function nextSlide() {
+  slides[current].classList.remove('active');
+  current++;
+  if (current < slides.length) {
+    slides[current].classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
+<html></html>
